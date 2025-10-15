@@ -55,6 +55,6 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "mcp", "~> 0.3.0"
+gem "mcp", "~> 0.4.0"
 
 gem "rack-cors", "~> 3.0"
